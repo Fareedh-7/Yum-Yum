@@ -1,0 +1,59 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+    align-items: center;
+}
+
+.navbar-logo{
+    width: 150px;
+}
+
+.navbar-menu{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    font-size: 18px;
+    color: #49775e;
+    cursor: pointer;
+}
+
+.navbar-right{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.navbar button{
+    padding: 10px 30px;
+    font-size: 18px;
+    color: #49775e;
+    border-radius: 50px;
+    border: 1px solid tomato;
+    background: transparent;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.navbar button:hover{
+    background-color: #fff4f2;
+}
+
+.navbar-menu .active{
+    padding-bottom: 2px;
+    border-bottom: 2px solid #49775e;
+}
+
+.navbar-basket{
+    position: relative;
+}
+
+.navbar-basket .dot{
+    position: absolute;
+    min-height: 10px;
+    min-width: 10px;
+    background-color: tomato;
+    border-radius: 50%;
+    top: -8px;
+    left: 20px;
+}
